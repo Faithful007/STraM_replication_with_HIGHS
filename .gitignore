@@ -1,0 +1,10 @@
+.spyproject/
+__pycache__/
+Data/maps/basisdata_norge
+Data/maps/NUTS
+temp/
+Data/Figures/
+Data/logs/
+Data/SPATIAL/Old
+Data/solved_model/
+/env/

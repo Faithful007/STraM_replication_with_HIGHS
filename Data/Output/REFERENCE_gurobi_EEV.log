@@ -1,0 +1,57 @@
+----------------------------
+Doing the following analysis: 
+FuelScen_carbontaxbase
+----------------------------
+Reading data...
+Reading and constructing data
+Function construct_sets Took 0.0007 seconds
+Function construct_network Took 0.0022 seconds
+Transport demand in the base year 2018 (in MTonnes):
+             product  tot_weight
+0           Dry bulk       94.86
+1   Container (fast)        4.07
+2   Container (slow)        9.23
+3  Break bulk (fast)       11.61
+4  Break bulk (slow)       15.37
+5           Neo bulk       19.28
+Function construct_ODD Took 0.2280 seconds
+Function construct_vehicles Took 0.2780 seconds
+Function construct_emission_transfer Took 0.0851 seconds
+Function construct_costs Took 1.2348 seconds
+Function construct_time_value Took 0.0006 seconds
+Function construct_investments Took 0.0040 seconds
+Function construct_charging_edges Took 0.0913 seconds
+Function construct_tech_readiness Took 0.0031 seconds
+Function construct_path_generation Took 0.1170 seconds
+Function construct_param2 Took 0.0374 seconds
+Function combined_sets Took 0.3281 seconds
+Function combined_sets Took 0.3433 seconds
+Done reading data.
+Time used reading the base data: 11.727684259414673
+Function combined_sets Took 0.1291 seconds
+Solving the first time period for initialization purposes...
+Function combined_sets Took 0.0433 seconds
+Model status        : Optimal
+Simplex   iterations: 2774
+Objective value     :  5.3711224688e+02
+P-D objective error :  1.0573311749e-16
+HiGHS run time      :          0.21
+the solution is feasible and optimal
+Solution time: 0.7847099304199219
+Function combined_sets Took 0.0651 seconds
+-----
+Constructing full EV model...
+Done constructing model.
+Time used constructing the model: 2.9409399032592773
+----------
+Solving model...
+the solution is feasible and optimal
+Solution time: 19.844122886657715
+Done solving model.
+Time used solving the model: 19.845065355300903
+----------Dumping EV output in pickle file.....done.
+Function combined_sets Took 0.3323 seconds
+Constructing EEV model...Done constructing EEV model.
+Time used constructing the model: 73.57171106338501
+----------
+Solving EEV model...

@@ -1,0 +1,39 @@
+# STraM testing with HiGHS: Python environment
+# ---------------------------------------------------------------
+# Python:   3.10 (tested with 3.10.11; ranges below are resolved for 3.10)
+# Platform: Windows + Git Bash (also used on Linux for the three tests)
+# Solver:   HiGHS 1.16.0 through Pyomo's 'appsi_highs' interface
+#           (replaces Gurobi; no licence needed)
+#
+# Set-up:
+#   py -3.10 -m venv env
+#   source env/Scripts/activate        # Linux: source env/bin/activate
+#   python -m pip install --upgrade pip
+#   pip install -r requirements-highs.txt
+#
+# This file replaces the two-step install used so far
+# (pip install -r requirements.txt, then pip install highspy typing_extensions).
+# ---------------------------------------------------------------
+
+# --- Optimisation model and solver ---
+pyomo>=6.8,<7
+highspy==1.16.0            # version behind the reported results
+typing_extensions>=4.12    # needed by Pyomo's appsi interface
+
+# --- Data handling ---
+numpy>=2.0,<2.3            # NumPy 2: needs the np.infty -> np.inf fix in Data/interpolate.py
+pandas>=2.2,<3             # pandas 3 does not support Python 3.10
+openpyxl>=3.1,<4           # reads the Excel input files
+chardet>=5,<8
+cloudpickle>=3,<4
+
+# --- Network and path generation ---
+networkx>=3.2,<3.5         # 3.5 and later need Python 3.11
+dijkstar>=2.6,<3
+
+# --- Plots and maps (not needed to solve the model) ---
+matplotlib>=3.8,<3.11
+basemap>=2.0,<3            # used by the _plot_*_on_map.py scripts
+
+# --- Optional ---
+# xlwings                  # only for test_excel_calculations.py; needs Excel installed
